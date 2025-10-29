@@ -1,0 +1,5 @@
+{
+  "name": "Shogi AI Arena",
+  "description": "Challenge a powerful AI in a game of Shogi (Japanese Chess). This application uses the Gemini API to power the AI opponent, providing a challenging and engaging experience. Make your move and see if you can outsmart the machine!",
+  "requestFramePermissions": []
+}
